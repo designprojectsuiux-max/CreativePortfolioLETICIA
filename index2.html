@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Salud mental en redes sociales</title>
+  <style>
+    body {
+      font-family: Verdana, Arial, Helvetica, sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+      margin: 0;
+      padding: 0;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding-top: 40px;
+      height: calc(100vh - 100px);
+    }
+
+    .hover-container {
+      position: relative;
+      width: 300px;
+    }
+
+    .hover-container img {
+      width: 100%;
+      display: block;
+      transition: opacity 0.3s ease;
+    }
+
+    .hover-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .hover-container:hover .hover-img {
+      opacity: 1;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- puedes agregar un título si lo deseas -->
+  </header>
+
+  <main>
+    <a href="index3.html">
+      <div class="hover-container">
+        <img src="img/tostadaSmsinquemar.png" alt="Tostada base">
+        <img class="hover-img" src="img/tostaSMpng.png" alt="Tostada con mensaje">
+      </div>
+    </a>
+  </main>
+
+  <footer>
+    Hecho por Leticia &copy; 2025
+  </footer>
+
+</body>
+</html>

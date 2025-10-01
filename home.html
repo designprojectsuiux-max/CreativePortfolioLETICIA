@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi nombre es Mouchette</title>
+  <style>
+    body {
+      font-family: Verdana, Arial, Helvetica, sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+      margin: 0;
+      padding: 0;
+    }
+
+    table {
+      width: 100%;
+      height: 100vh;
+      border-collapse: collapse;
+    }
+
+    td {
+      vertical-align: top;
+      padding: 20px;
+    }
+
+    .menu {
+      width: 200px;
+      background-color: #ffffff;
+      border-right: 2px solid #000000;
+    }
+
+    .menu label {
+      display: block;
+      margin: 8px 0;
+      font-size: 13px;
+    }
+
+    .menu input[type="checkbox"] {
+      margin-right: 6px;
+    }
+
+    .menu a {
+      color: #0000ff;
+      text-decoration: none;
+    }
+
+    .menu a:hover {
+      text-decoration: underline;
+    }
+
+    .submenu {
+      display: none;
+      margin-left: 15px;
+    }
+
+    /* Estilo para las imágenes */
+    main {
+      display: flex;
+      gap: 40px;
+      padding: 40px;
+    }
+
+    .image-wrapper {
+      position: relative;
+      width: 300px;
+    }
+
+    .base-img, .hover-img {
+      width: 100%;
+      transition: opacity 0.3s ease;
+      display: block;
+    }
+
+    .hover-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+    }
+
+    .image-wrapper:hover .hover-img {
+      opacity: 1;
+    }
+
+    .text-overlay {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background: rgba(255,255,255,0.8);
+      padding: 10px;
+      font-size: 14px;
+    }
+
+    .text-overlay .title {
+      font-weight: bold;
+      text-decoration: none;
+      color: #000;
+    }
+  </style>
+
+  <script>
+    function toggleSubmenu() {
+      const submenu = document.getElementById("artista-submenu");
+      submenu.style.display = submenu.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</head>
+<body>
+  <table>
+    <tr>
+      <td class="menu">
+        <label>
+          <input type="checkbox" name="respuesta">
+          <a href="#">Mi nombre es Leticia</a>
+        </label>
+        <label>
+          <input type="checkbox" name="respuesta">
+          <a href="#">Soy de Madrid</a>
+        </label>
+        <label>
+          <input type="checkbox" name="respuesta">
+          <a href="#">Soy estilista de moda</a>
+        </label>
+        <label>
+          <input type="checkbox" name="respuesta" onclick="toggleSubmenu()">
+          <a href="#">Comunicación digital</a>
+        </label>
+
+        <div id="artista-submenu" class="submenu">
+          <label>
+            <a href="poesia.html">Salud mental en redes sociales</a>
+          </label>
+          <label>
+            <a href="imagenes.html">Notas de prensa</a>
+          </label>
+          <label>
+            <a href="misterio.html">Vídeos de clase</a>
+          </label>
+        </div>
+      </td>
+      <td>
+        <main>
+          <!-- Imagen 1: Tostada vacía -->
+          <div class="image-wrapper">
+            <img class="base-img" src="img/tostada.png" alt="Tostada sin nada">
+            <img class="hover-img" src="img/tostadanombre.png" alt="Hover">
+            <div class="text-overlay">
+              <a href="#" class="title">Tostada base</a>
+              <p>Sólo pan, lista para lo que venga.</p>
+            </div>
+          </div>
+
+  
+        </main>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
